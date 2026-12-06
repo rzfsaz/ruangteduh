@@ -1,0 +1,19 @@
+{
+  "appId": "id.teduh.ibadah",
+  "appName": "Teduh",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#f7f8f2"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_teduh",
+      "iconColor": "#254e3b"
+    },
+    "SystemBars": {
+      "style": "LIGHT",
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

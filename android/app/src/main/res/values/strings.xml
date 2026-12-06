@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Teduh</string>
+    <string name="title_activity_main">Teduh</string>
+    <string name="package_name">id.teduh.ibadah</string>
+    <string name="custom_url_scheme">id.teduh.ibadah</string>
+</resources>

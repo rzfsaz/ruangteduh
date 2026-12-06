@@ -1,0 +1,12 @@
+Teduh 1.0.0 — Third-party notices
+
+Indonesia prayer timetables: Kementerian Agama Republik Indonesia (Bimas Islam), distributed by Sajadah's public data API.
+https://bimasislam.kemenag.go.id/jadwalshalat
+https://sajadah.org/id/data-terbuka
+Tables are retained unchanged, with provider metadata in each JSON file. Approximate region coordinates are only used for manual-location qibla display, not to calculate official prayer times.
+
+Prayer calculation outside official regions: Adhan by Batoul Apps, MIT license. Java 1.2.1, JavaScript package version recorded in package-lock.json.
+Audio: Beautiful adhan.ogg, Adam-synagda, CC0 1.0 Universal.
+https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg
+Font: Manrope, SIL Open Font License (fonts/OFL.txt).
+Capacitor and @photostructure/tz-lookup: see bundled licenses directory.
