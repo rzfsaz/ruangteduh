@@ -1,12 +1,12 @@
 <div align="center">
   <img src="dist/icon.svg" alt="Ikon Teduh" width="72" />
-  <h1>Teduh</h1>
-  <p><strong>Ambil jeda. Dekat kembali.</strong></p>
-  <p>Teman ibadah harian yang tenang, segar, dan gratis untuk Android.</p>
+  <h1>Ruang Teduh</h1>
+  <p><strong>Teduh, teman untuk kembali.</strong></p>
+  <p>Jadwal salat, adzan, kiblat, dan dzikir dalam satu aplikasi Android yang gratis.</p>
   <p>
-    <a href="https://github.com/rzfsaz/teduh-android/releases/latest"><img alt="Rilis terbaru" src="https://img.shields.io/github/v/release/rzfsaz/teduh-android?style=flat-square&color=52785f"></a>
-    <img alt="Android 7+" src="https://img.shields.io/badge/Android-7%2B-52785f?style=flat-square">
-    <img alt="Bahasa Indonesia" src="https://img.shields.io/badge/bahasa-Indonesia-ddeea5?style=flat-square&labelColor=33473a">
+    <a href="https://github.com/rzfsaz/ruangteduh/releases/latest"><img alt="Rilis terbaru" src="https://img.shields.io/github/v/release/rzfsaz/ruangteduh?style=flat-square&color=52785f"></a>
+    <img alt="Android" src="https://img.shields.io/badge/Android-tersedia-52785f?style=flat-square">
+    <img alt="iOS" src="https://img.shields.io/badge/iOS-coming%20soon-ddeea5?style=flat-square&labelColor=33473a">
   </p>
 </div>
 
@@ -14,67 +14,66 @@
   <img src="assets/teduh-pratinjau.jpg" alt="Tampilan beranda Teduh di Android" width="300" />
 </p>
 
-Teduh membantu kamu menjaga ritme ibadah di tengah hari yang ramai: lihat jadwal salat untuk daerahmu, dengar adzan, temukan arah kiblat, dan lanjutkan dzikir tanpa perlu membuat akun.
+**Ambil jeda. Dekat kembali.** Teduh membantu kamu menjaga waktu salat dan menemukan ruang kecil untuk ibadah di tengah hari yang sibuk.
 
-## Yang ada di dalamnya
+## Fitur
 
-- **Jadwal salat Indonesia** berdasarkan tabel Kemenag RI melalui data terbuka Sajadah. Pilih daerah manual atau izinkan lokasi saat aplikasi dipakai.
-- **Tetap berguna saat offline.** Jadwal 2026–2027 untuk 124 wilayah di Bali dan Jawa serta Makassar disimpan di aplikasi. Daerah lain dapat mengambil jadwal saat internet tersedia.
-- **Pengingat sebelum dan saat salat.** Alarm Android dijadwalkan untuk pengingat lima menit lebih awal dan adzan. Rekaman adzan tersedia offline.
-- **Kiblat dari sensor HP**, dengan koreksi utara sejati dan petunjuk kalibrasi.
-- **Ruang dzikir dan penanda salat** dengan progres yang disimpan di perangkat.
-- **Gratis dan tanpa iklan.** Dukungan sukarela satu kali lewat Google Play sedang disiapkan; donasi tidak membuka fitur khusus.
+- **Jadwal salat Indonesia** dari tabel Kemenag RI melalui data terbuka Sajadah. Pilih daerah sendiri atau gunakan lokasi saat aplikasi dibuka.
+- **Offline di Bali dan Jawa.** Jadwal 2026–2027 untuk 124 wilayah di Bali dan Jawa tersimpan di aplikasi. Daerah lain dapat memuat jadwal saat internet tersedia.
+- **Pengingat salat** lima menit sebelumnya dan adzan dari rekaman offline.
+- **Kompas kiblat yang lebih mudah diikuti.** Emoji 🕋 berada di ujung penanda arah dan bergerak mengikuti sensor ponsel.
+- **Tema terang dan gelap** dengan pilihan yang tersimpan di perangkat.
+- **Dzikir dan checklist salat** tanpa akun, iklan, atau langganan.
+- **Dukung Teduh** lewat donasi sukarela satu kali di Google Play, setelah produk pembayaran diaktifkan.
 
-## Unduh Teduh 1.0.3
+## Coba versi Android
 
-**[Buka halaman GitHub Release](https://github.com/rzfsaz/teduh-android/releases/latest)** untuk mengunduh file:
+**[Unduh Teduh 1.0.4 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
 
-- `Teduh-1.0.3.apk` — aplikasi yang bisa dipasang langsung di Android 7 atau lebih baru.
-- `Teduh-1.0.3.aab` — paket untuk proses unggah dan pengujian di Google Play Console; file ini tidak dipasang langsung seperti APK.
-- File `.sha256` — checksum untuk memeriksa unduhan.
+Di halaman release tersedia APK untuk dipasang langsung, AAB untuk Google Play Console, dan checksum. AAB tidak dipasang langsung seperti APK. Build ini adalah preview untuk dicoba sebelum proses Google Play.
 
-Ini adalah **preview publik untuk pengujian**, belum rilis Google Play. Android mungkin meminta izin memasang aplikasi dari browser atau pengelola file. Sebelum mengandalkan alarm, izinkan notifikasi dan alarm tepat waktu, gunakan waktu otomatis, lalu uji di HP kamu. Penghemat baterai, mode jangan ganggu, dan pengaturan tiap merek HP dapat memengaruhi alarm.
+Sebelum mengandalkan alarm, izinkan notifikasi dan alarm tepat waktu, pakai tanggal serta waktu otomatis, lalu uji di ponselmu. Penghemat baterai, mode Jangan Ganggu, force stop, dan pengaturan tiap merek ponsel dapat memengaruhi alarm.
 
-## Jadwal dan ketepatan
+## iOS
 
-Jadwal resmi yang tersedia dipakai apa adanya; aplikasi tidak mengubah angka tabel. Cache diperbarui saat aplikasi dibuka atau diminta, lalu disimpan agar layar tetap stabil ketika offline. Bila jadwal untuk tanggal atau daerah belum tersedia, Teduh tidak menggantinya diam-diam dengan hitungan perkiraan dan tidak menjadwalkan alarm untuk data yang hilang.
+**iOS coming soon.** Versi iOS belum tersedia; build saat ini khusus Android.
 
-> Jadwal salat adalah hal penting. Cocokkan daerah dan waktunya dengan sumber setempat, terutama sebelum mengandalkan alarm. Uji suara dan ketepatan alarm pada perangkat Android yang akan dipakai.
+## Waktu salat dan lokasi
 
-GPS diperbarui saat aplikasi digunakan atau dibuka kembali. Teduh tidak melacak lokasi terus-menerus di latar belakang. Saat aplikasi ditutup, alarm memakai lokasi terakhir yang tersimpan.
+Teduh memakai tabel jadwal apa adanya dan menyimpan data agar tetap terlihat saat offline. Jika jadwal untuk tanggal atau wilayah belum tersedia, aplikasi tidak menggantinya diam-diam dengan hitungan perkiraan. GPS diperbarui saat aplikasi digunakan atau dibuka kembali. Teduh tidak melacak lokasi terus-menerus di latar belakang.
 
-## Mulai dari source
+> Waktu salat penting. Cocokkan daerah dan jadwal yang tampil dengan sumber setempat, lalu uji alarm pada ponsel yang akan dipakai.
 
-**Perlu:** Node.js, JDK 21, dan Android SDK 36.
+## Menjalankan source
+
+Perlu Node.js, JDK 21, dan Android SDK 36.
 
 ```sh
 npm ci
-npm test
 npm run android:sync
+npm test
 ```
 
-Buat `android/local.properties` dengan `sdk.dir` yang menunjuk ke Android SDK di komputermu, lalu:
+Buat `android/local.properties` yang menunjuk ke Android SDK, lalu jalankan:
 
 ```sh
 cd android
 ./gradlew :app:testDebugUnitTest :app:assembleDebug
 ```
 
-APK debug akan dibuat di `android/app/build/outputs/apk/debug/app-debug.apk`. Kunci rilis tidak disimpan dalam repository. Untuk publikasi Play, siapkan konfigurasi upload key milikmu dan buat produk donasi di Play Console dengan ID `teduh_tip_5000`, `teduh_tip_10000`, `teduh_tip_25000`, dan `teduh_tip_50000`.
+Kunci rilis tidak disimpan dalam repository. Untuk Google Play, siapkan upload key milikmu dan buat empat produk dukungan di Play Console: `teduh_tip_5000`, `teduh_tip_10000`, `teduh_tip_25000`, dan `teduh_tip_50000`.
 
 ## Privasi dan sumber
 
-Teduh tidak memerlukan akun atau analitik. Preferensi, checklist salat, hitungan dzikir, dan cache disimpan di perangkat. Lokasi GPS tidak dikirim ke server Teduh; permintaan jadwal memakai ID daerah dan tahun. Android Geocoder dapat memproses koordinat untuk mencari nama daerah, mengikuti layanan pada perangkat.
+Teduh tidak memerlukan akun atau analitik. Preferensi, checklist salat, hitungan dzikir, serta cache jadwal disimpan di perangkat. GPS tidak dikirim ke server Teduh; permintaan jadwal menggunakan ID wilayah dan tahun. Android Geocoder dapat memproses koordinat untuk menemukan nama daerah mengikuti layanan perangkat.
 
-- [Draf kebijakan privasi](legal/privacy-policy-draft.md) — masih perlu email pengelola dan peninjauan sebelum dipakai sebagai kebijakan publik.
+- [Draf kebijakan privasi](legal/privacy-policy-draft.md), masih perlu email pengelola dan peninjauan sebelum dipakai sebagai kebijakan publik.
 - [Sumber dan lisensi komponen](dist/NOTICE.txt)
-- [Catatan QA 1.0.3](docs/QA-1.0.3.md)
-- [Catatan rilis](releases/1.0.3.md)
+- [Catatan QA 1.0.4](docs/QA-1.0.4.md)
+- [Catatan rilis 1.0.4](releases/1.0.4.md)
 
-## Kondisi pengujian
+## Status
 
-Tes JavaScript dan unit test Android telah dijalankan pada build ini. Data jadwal juga diperiksa silang terhadap sumber pembanding untuk 19.220 waktu di Bali, Jawa, dan Makassar pada Oktober 2026; pemeriksaan silang bukan sertifikasi Kemenag. Build ini **belum diuji pada HP Android fisik atau melalui transaksi Google Play**. Alarm di latar belakang, sensor kiblat, dan pembelian perlu diuji lagi pada perangkat dan akun Play Console sebelum rilis toko.
+Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.4 memperhalus penunjuk kiblat dan menambahkan tema gelap; build baru ini menunggu satu kali uji di ponsel sebelum kita lanjut ke Google Play.
 
-## Lisensi
-
-Belum ada file lisensi untuk source repository ini. Komponen pihak ketiga dan aset masing-masing mengikuti lisensi yang dicantumkan di `dist/NOTICE.txt` dan folder `dist/licenses/`.
+Source repository ini belum memiliki file lisensi penggunaan ulang. Komponen pihak ketiga mengikuti lisensi yang dicantumkan di `dist/NOTICE.txt` dan `dist/licenses/`.

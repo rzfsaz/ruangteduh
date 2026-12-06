@@ -1,14 +1,14 @@
 {
-  "name": "teduh-android",
-  "version": "1.0.3",
-  "description": "Aplikasi ibadah Android gratis: jadwal salat, adzan, pengingat 5 menit, kiblat, dzikir.",
+  "name": "ruangteduh",
+  "version": "1.0.4",
+  "description": "Teman ibadah harian: waktu salat, adzan, kiblat Ka’bah, dzikir, dan tema gelap.",
   "main": "index.js",
   "scripts": {
     "build": "esbuild app.mjs --bundle --minify --outfile=dist/app.js",
     "test": "node --test tests/*.test.mjs",
     "android:sync": "npm run build && cap sync android"
   },
-  "keywords": [],
+  "keywords": ["islam", "salat", "kiblat", "adzan", "indonesia", "android"],
   "author": "",
   "license": "UNLICENSED",
   "type": "commonjs",
