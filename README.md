@@ -6,7 +6,7 @@
   <p>
     <a href="https://github.com/rzfsaz/ruangteduh/releases/latest"><img alt="Rilis terbaru" src="https://img.shields.io/github/v/release/rzfsaz/ruangteduh?style=flat-square&color=52785f"></a>
     <img alt="Android" src="https://img.shields.io/badge/Android-tersedia-52785f?style=flat-square">
-    <img alt="iOS" src="https://img.shields.io/badge/iOS-coming%20soon-ddeea5?style=flat-square&labelColor=33473a">
+    <img alt="iOS" src="https://img.shields.io/badge/iOS-belum%20tersedia-ddeea5?style=flat-square&labelColor=33473a">
   </p>
 </div>
 
@@ -22,21 +22,22 @@
 - **Offline di Bali dan Jawa.** Jadwal 2026–2027 untuk 124 wilayah di Bali dan Jawa tersimpan di aplikasi. Daerah lain dapat memuat jadwal saat internet tersedia.
 - **Pengingat salat** lima menit sebelumnya dan adzan dari rekaman offline.
 - **Kompas kiblat yang lebih mudah diikuti.** Emoji 🕋 berada di ujung penanda arah dan bergerak mengikuti sensor ponsel.
-- **Tema terang dan gelap** dengan pilihan yang tersimpan di perangkat.
+- **Tiga tema**: terang, gelap, dan biru; pilihan tersimpan di perangkat.
+- **Hadis hari ini** yang berganti tiap hari, tersedia offline, dan disertai tautan rujukan.
 - **Dzikir dan checklist salat** tanpa akun, iklan, atau langganan.
-- **Dukung Teduh** lewat donasi sukarela satu kali di Google Play, setelah produk pembayaran diaktifkan.
+- **Masukan langsung ke pengembang** lewat [Telegram @noutq](https://t.me/noutq).
 
 ## Coba versi Android
 
-**[Unduh Teduh 1.0.4 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
+**[Unduh Teduh 1.0.5 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
 
-Di halaman release tersedia APK untuk dipasang langsung, AAB untuk Google Play Console, dan checksum. AAB tidak dipasang langsung seperti APK. Build ini adalah preview untuk dicoba sebelum proses Google Play.
+Di halaman release tersedia APK untuk dipasang langsung dan file checksum. Distribusi saat ini lewat GitHub; publikasi toko aplikasi sedang tidak direncanakan.
 
 Sebelum mengandalkan alarm, izinkan notifikasi dan alarm tepat waktu, pakai tanggal serta waktu otomatis, lalu uji di ponselmu. Penghemat baterai, mode Jangan Ganggu, force stop, dan pengaturan tiap merek ponsel dapat memengaruhi alarm.
 
 ## iOS
 
-**iOS coming soon.** Versi iOS belum tersedia; build saat ini khusus Android.
+Versi iOS belum tersedia. Build yang ada saat ini khusus Android.
 
 ## Waktu salat dan lokasi
 
@@ -61,7 +62,7 @@ cd android
 ./gradlew :app:testDebugUnitTest :app:assembleDebug
 ```
 
-Kunci rilis tidak disimpan dalam repository. Untuk Google Play, siapkan upload key milikmu dan buat empat produk dukungan di Play Console: `teduh_tip_5000`, `teduh_tip_10000`, `teduh_tip_25000`, dan `teduh_tip_50000`.
+APK release di GitHub memakai kunci penandatangan pemilik proyek. Kunci tersebut tidak disimpan dalam repository; build lokal perlu kunci rilis milik pembuat build sendiri.
 
 ## Privasi dan sumber
 
@@ -69,11 +70,11 @@ Teduh tidak memerlukan akun atau analitik. Preferensi, checklist salat, hitungan
 
 - [Draf kebijakan privasi](legal/privacy-policy-draft.md), masih perlu email pengelola dan peninjauan sebelum dipakai sebagai kebijakan publik.
 - [Sumber dan lisensi komponen](dist/NOTICE.txt)
-- [Catatan QA 1.0.4](docs/QA-1.0.4.md)
-- [Catatan rilis 1.0.4](releases/1.0.4.md)
+- [Catatan QA 1.0.5](docs/QA-1.0.5.md)
+- [Catatan rilis 1.0.5](releases/1.0.5.md)
 
 ## Status
 
-Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.4 memperhalus penunjuk kiblat dan menambahkan tema gelap; build baru ini menunggu satu kali uji di ponsel sebelum kita lanjut ke Google Play.
+Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.5 memperbarui koreksi kompas saat lokasi berubah, menambah tiga tema, dan membawa hadis harian. Build ini menunggu satu kali uji pemilik di ponsel. Distribusi melalui toko aplikasi sedang ditunda.
 
 Source repository ini belum memiliki file lisensi penggunaan ulang. Komponen pihak ketiga mengikuti lisensi yang dicantumkan di `dist/NOTICE.txt` dan `dist/licenses/`.

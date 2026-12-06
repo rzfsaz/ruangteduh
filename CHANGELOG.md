@@ -1,5 +1,16 @@
 # Catatan perubahan
 
+## 1.0.5 | Arah lebih akurat, warna baru
+
+- Menyegarkan koreksi utara magnetik setiap lokasi berubah dan meningkatkan laju sensor kompas untuk gerak yang lebih lembut.
+- Menjelaskan kapan lokasi manual memakai titik wilayah dan kapan arah memakai akurasi GPS.
+- Menambahkan pilihan tema terang, gelap, dan biru.
+- Mengganti ruang renungan statis dengan hadis harian yang berganti berdasarkan tanggal dan memiliki tautan rujukan.
+- Menambahkan tautan masukan ke Telegram pengembang.
+- Tidak menyertakan fitur donasi atau alur pembayaran di versi ini; Saweria dapat ditambahkan nanti.
+
+Lihat [catatan rilis lengkap](releases/1.0.5.md) dan [laporan QA](docs/QA-1.0.5.md).
+
 ## 1.0.4 | Kompas yang lebih teduh
 
 - Menambahkan penanda emoji 🕋 di ujung arah kiblat dan petunjuk cara menyelaraskan ponsel.

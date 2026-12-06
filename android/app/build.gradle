@@ -7,8 +7,8 @@ android {
         applicationId "id.teduh.ibadah"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 5
-        versionName "1.0.4"
+        versionCode 6
+        versionName "1.0.5"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -31,9 +31,6 @@ repositories {
 }
 
 dependencies {
-    // Google's current Play Billing guide and Maven metadata list 9.1.0 as latest.
-    //noinspection GradleDependency
-    implementation "com.android.billingclient:billing:9.1.0"
     implementation "com.batoulapps.adhan:adhan:1.2.1"
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"

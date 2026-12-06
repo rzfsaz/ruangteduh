@@ -39,7 +39,10 @@ public class TeduhCompassPlugin extends Plugin implements SensorEventListener {
         }
         declination = new GeomagneticField((float) lat, (float) lon, (float) altitude, System.currentTimeMillis()).getDeclination();
         if (!listening) {
-            sensors.registerListener(this, rotationVector, SensorManager.SENSOR_DELAY_UI);
+            if (!sensors.registerListener(this, rotationVector, SensorManager.SENSOR_DELAY_GAME)) {
+                call.reject("Sensor kompas tidak dapat dimulai");
+                return;
+            }
             listening = true;
         }
         JSObject result = new JSObject();

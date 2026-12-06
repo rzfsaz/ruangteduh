@@ -24,26 +24,21 @@ Teduh menyimpan pilihan lokasi, pengaturan pengingat, checklist salat, hitungan 
 
 Jika pengguna mengaktifkannya, Teduh menjadwalkan alarm salat, pengingat lima menit sebelumnya, dan pemutaran rekaman adzan yang dibundel di aplikasi. Android mengelola alarm terjadwal. Rekaman adzan diputar dari penyimpanan aplikasi dan tidak dikirim ke server.
 
-## Dukungan sukarela
-
-Teduh menyediakan pilihan dukungan satu kali melalui Google Play Billing. Google Play memproses pembayaran dan informasi pembayaran sesuai kebijakan Google. Teduh menerima status transaksi dan ID produk untuk menyelesaikan dukungan; token transaksi hanya digunakan sementara untuk menyelesaikan transaksi melalui Google Play, tidak disimpan oleh Teduh, dan tidak dikirim ke server Teduh. Dukungan tidak membuka fitur atau konten tambahan.
-
 ## Penyedia layanan
 
 - **Android Geocoder:** membantu mengubah koordinat menjadi nama daerah. Ketersediaan dan pemrosesan jaringan mengikuti perangkat serta layanan Android yang dipakai.
 - **Sajadah:** menyediakan tabel jadwal. Teduh meminta jadwal berdasarkan ID wilayah dan tahun melalui HTTPS. Pemrosesan alamat IP dan log permintaan mengikuti kebijakan Sajadah.
 - **Kementerian Agama RI:** sumber jadwal yang dirujuk melalui data terbuka Sajadah.
-- **Google Play Billing:** memproses pembayaran dukungan satu kali. Data pembayaran ditangani Google Play; Teduh tidak menerima nomor kartu atau detail rekening.
 
 Teduh tidak mengintegrasikan iklan, analitik, atau pelacak. Rekaman adzan yang dibundel diputar dari penyimpanan aplikasi dan tidak diunggah.
 
 ## Retensi dan pilihan pengguna
 
-Data aplikasi tetap berada di perangkat sampai pengguna menghapus data aplikasi atau mencopot Teduh. Data yang dikirim ke penyedia Geocoder atau Sajadah diproses mengikuti kebijakan dan masa simpan masing-masing penyedia. Teduh tidak menyimpan detail pembayaran atau token transaksi. Pengguna dapat memilih daerah manual, mencabut izin lokasi, notifikasi, atau alarm melalui Pengaturan Android. Jika izin alarm tepat waktu dicabut, alarm salat tidak dapat dijadwalkan secara presisi.
+Data aplikasi tetap berada di perangkat sampai pengguna menghapus data aplikasi atau mencopot Teduh. Data yang dikirim ke penyedia Geocoder atau Sajadah diproses mengikuti kebijakan dan masa simpan masing-masing penyedia. Pengguna dapat memilih daerah manual, mencabut izin lokasi, notifikasi, atau alarm melalui Pengaturan Android. Jika izin alarm tepat waktu dicabut, alarm salat tidak dapat dijadwalkan secara presisi.
 
 ## Privasi anak
 
-Teduh tidak meminta akun. Pengelola tetap perlu menetapkan target usia dan mengisi deklarasi konten di Google Play Console sebelum mengirim aplikasi untuk ditinjau.
+Teduh tidak meminta akun. Jika aplikasi kelak diajukan ke Google Play, pengelola perlu menetapkan target usia dan melengkapi deklarasi konten sebelum mengirimnya untuk ditinjau.
 
 ## Perubahan dan kontak
 
