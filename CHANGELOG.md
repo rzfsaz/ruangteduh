@@ -1,5 +1,14 @@
 # Catatan perubahan
 
+## 1.0.6 | Biru lebih terasa
+
+- Mempertegas tema biru dengan latar biru langit, tombol kobalt, dan ilustrasi beranda bernuansa biru.
+- Memusatkan ikon tutup dialog dan memperbesar area sentuhnya menjadi 44 piksel.
+- Merapikan tinggi baris serta posisi ikon dan teks pada navigasi, pilihan dzikir, tombol, dan zona waktu.
+- Memperbaiki susunan kontrol tanggal pada layar sempit.
+
+Lihat [catatan rilis](releases/1.0.6.md) dan [pemeriksaan UI](docs/QA-1.0.6.md).
+
 ## 1.0.5 | Arah lebih akurat, warna baru
 
 - Menyegarkan koreksi utara magnetik setiap lokasi berubah dan meningkatkan laju sensor kompas untuk gerak yang lebih lembut.

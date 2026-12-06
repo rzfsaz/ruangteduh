@@ -1,6 +1,6 @@
 {
   "name": "ruangteduh",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Teman ibadah harian gratis: waktu salat, adzan, kiblat, hadis harian, dzikir, dan tiga tema warna.",
   "main": "index.js",
   "scripts": {

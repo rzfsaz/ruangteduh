@@ -26,17 +26,33 @@ select,input[type=number],.search{border-color:var(--control-border)}
 .bottom-nav{border-color:var(--control-border)}
 :root[data-theme="dark"] .bottom-nav{border-color:var(--control-border)}
 
-/* An optional cool blue palette; theme choice is stored on the device. */
-:root[data-theme="blue"]{color-scheme:light;--paper:#edf5fa;--ink:#18364d;--muted:#50697c;--line:#d4e2ec;--lime:#bfdeef;--peach:#d7e9f4;--forest:#245c7a;--surface:#fbfdff;--surface-soft:#e3eef5;--surface-mid:#d9e8f2;--surface-alt:#dfeaf2;--surface-peach:#e7f0f6;--field-border:#9ab6c9;--counter-border:#bed5e5;--counter-outline:#a9c5d7;--counter-shadow:#9bb9cc;--focus:#1c5275;--control-border:#66869a;--switch-off:#66869a}
+/* Sky-blue surfaces and cobalt controls carry the blue theme through each screen. */
+:root[data-theme="blue"]{color-scheme:light;--paper:#e3edff;--ink:#102d60;--muted:#2f4d76;--line:#b8ccee;--lime:#9fc5ff;--peach:#c6dcff;--forest:#174cc6;--surface:#f5f8ff;--surface-soft:#d3e3ff;--surface-mid:#c4d8fa;--surface-alt:#ccddfb;--surface-peach:#d7e6ff;--field-border:#355e9e;--counter-border:#7daaf0;--counter-outline:#355e9e;--counter-shadow:#6593db;--focus:#133a9a;--control-border:#355e9e;--switch-off:#355e9e}
+:root[data-theme="blue"] .location-dot{background:var(--forest)}
+:root[data-theme="blue"] .hero-bottom,:root[data-theme="blue"] .prayer-cell small,:root[data-theme="blue"] .counter-button small,:root[data-theme="blue"] .qibla-guide small{opacity:1}
 :root[data-theme="blue"] .bottom-nav{border-color:var(--control-border)}
 :root[data-theme="blue"] .bottom-nav button.active{color:#f5faff}
 :root[data-theme="blue"] .prayer-cell.next{color:#f5faff}
-:root[data-theme="blue"] .compass{border-color:#789bb1;background:repeating-conic-gradient(from -1deg,#245c7a33 0deg 1deg,transparent 1deg 15deg)}
-:root[data-theme="blue"] .compass::after{border-color:#789bb1}
-:root[data-theme="blue"] .compass::before{border-color:#9cb8ca}
-:root[data-theme="blue"] .compass-needle:after{border-top-color:#8fb9d3}
-:root[data-theme="blue"] .compass-center{border-color:#245c7a}
-:root[data-theme="blue"] .daily .star{color:#567e9c}
+:root[data-theme="blue"] .compass{border-color:#4165ad;background:repeating-conic-gradient(from -1deg,#174cc64d 0deg 1deg,transparent 1deg 15deg)}
+:root[data-theme="blue"] .compass::after{border-color:#4165ad}
+:root[data-theme="blue"] .compass::before{border-color:#638ac8}
+:root[data-theme="blue"] .compass-needle:after{border-top-color:#5a92ec}
+:root[data-theme="blue"] .compass-center{border-color:var(--forest)}
+:root[data-theme="blue"] .daily .star{color:#3165c4}
+:root[data-theme="blue"] .hero-art #arch stop:first-child{stop-color:#4086ef}
+:root[data-theme="blue"] .hero-art #arch stop:last-child{stop-color:#80b4ff}
+:root[data-theme="blue"] .hero-art #inside stop:first-child{stop-color:#183fa7}
+:root[data-theme="blue"] .hero-art #inside stop:last-child{stop-color:#83b7ff}
+:root[data-theme="blue"] .hero-art #ball stop:first-child{stop-color:#eff8ff}
+:root[data-theme="blue"] .hero-art #ball stop[offset=".5"]{stop-color:#9dccff}
+:root[data-theme="blue"] .hero-art #ball stop:last-child{stop-color:#4c8de1}
+:root[data-theme="blue"] .hero-art [fill="#c1d989"]{fill:#b3d5ff}
+:root[data-theme="blue"] .hero-art [fill="#dff0b1"]{fill:#dfedff}
+:root[data-theme="blue"] .hero-art [fill="#9dbb6a"]{fill:#5a92ec}
+:root[data-theme="blue"] .hero-art [fill="#829f58"]{fill:#316bc8}
+:root[data-theme="blue"] .hero-art [fill="#aed078"]{fill:#80b4ff}
+:root[data-theme="blue"] .hero-art [fill="#88ae59"]{fill:#3c79d8}
+:root[data-theme="blue"] .hero-art [fill="#f5f8cc"]{fill:#f2f8ff}
 .compass-needle{transition:transform .11s linear;will-change:transform}
 .qibla-location-note{margin-top:8px;font-size:11px;line-height:1.55;color:var(--muted)}
 .daily .quote-source{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
@@ -51,8 +67,34 @@ select,input[type=number],.search{border-color:var(--control-border)}
 .theme-choice input:checked+.theme-choice-body{padding:7px 3px;border:2px solid var(--forest);background:var(--surface-mid)}
 .theme-choice input:focus-visible+.theme-choice-body{outline:3px solid var(--focus);outline-offset:3px}
 .theme-swatch{width:17px;height:17px;flex:0 0 17px;border:1px solid var(--control-border);border-radius:50%}
-.swatch-light{background:#f7f8f2}.swatch-dark{background:#111813}.swatch-blue{background:#edf5fa}
+.swatch-light{background:#f7f8f2}.swatch-dark{background:#111813}.swatch-blue{background:#174cc6}
 .platform-status{display:inline-flex;align-items:center;margin-top:12px;padding:7px 10px;border:1px solid var(--control-border);border-radius:9px;font-size:10px;font-weight:650}
 .telegram-link{display:flex;width:max-content;max-width:100%;align-items:center;margin-top:12px;padding:10px 12px;border:1px solid var(--control-border);border-radius:12px;font-size:11px;font-weight:700;color:var(--ink)}
 @media(max-width:360px){.theme-picker{gap:6px}.theme-choice-body{gap:5px;font-size:10px}}
 @media(max-width:760px){:root[data-theme="blue"] .bottom-nav button.active{background:var(--surface-mid);color:var(--forest)}}
+
+/* Remove native button padding and inline-SVG baseline space from compact controls. */
+button{line-height:1.25}
+button svg,.bottom-nav [data-icon]{display:block;flex-shrink:0}
+.icon-button,.topbar>.icon-button{width:44px;height:44px;padding:0;display:grid;place-items:center;line-height:1}
+.icon-button svg{width:20px;height:20px}
+.modal-title{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;align-items:center}
+.modal-title h2{min-width:0;font-size:22px;line-height:1.25}
+.modal-title .icon-button{width:44px;height:44px;padding:0}
+.modal-title .icon-button svg{width:20px;height:20px}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;line-height:1.35;text-align:center}
+.text-button{min-height:44px;line-height:1.25}
+.location-pill{min-height:44px;min-width:0;line-height:1.2}
+.location-pill .chevron{display:grid;place-items:center;line-height:1;flex-shrink:0}
+.bottom-nav button{justify-content:center;line-height:1.2}
+.bottom-nav [data-icon]{display:grid;place-items:center;line-height:0}
+.bottom-nav button>span:last-child{display:block;line-height:1.2}
+.big-time{display:flex;align-items:center;gap:8px}
+.big-time small{margin-left:0;line-height:1.2}
+.dhikr-selector button{display:grid;place-items:center;min-height:44px;line-height:1.3}
+.schedule-row .bell-button{display:grid;place-items:center;width:44px;height:44px;padding:0;flex-shrink:0}
+.schedule-top{flex-wrap:wrap;gap:12px}
+.date-controls{margin-left:auto}
+.date-controls button{display:grid;place-items:center;width:44px;height:44px;padding:0;line-height:1}
+select{min-height:44px;line-height:1.4}
+@media(max-width:760px){.bottom-nav button{padding-top:9px;padding-bottom:9px}}

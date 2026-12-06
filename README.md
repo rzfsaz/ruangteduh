@@ -29,7 +29,7 @@
 
 ## Coba versi Android
 
-**[Unduh Teduh 1.0.5 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
+**[Unduh Teduh 1.0.6 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
 
 Di halaman release tersedia APK untuk dipasang langsung dan file checksum. Distribusi saat ini lewat GitHub; publikasi toko aplikasi sedang tidak direncanakan.
 
@@ -70,11 +70,11 @@ Teduh tidak memerlukan akun atau analitik. Preferensi, checklist salat, hitungan
 
 - [Draf kebijakan privasi](legal/privacy-policy-draft.md), masih perlu email pengelola dan peninjauan sebelum dipakai sebagai kebijakan publik.
 - [Sumber dan lisensi komponen](dist/NOTICE.txt)
-- [Catatan QA 1.0.5](docs/QA-1.0.5.md)
-- [Catatan rilis 1.0.5](releases/1.0.5.md)
+- [Catatan QA 1.0.6](docs/QA-1.0.6.md)
+- [Catatan rilis 1.0.6](releases/1.0.6.md)
 
 ## Status
 
-Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.5 memperbarui koreksi kompas saat lokasi berubah, menambah tiga tema, dan membawa hadis harian. Build ini menunggu satu kali uji pemilik di ponsel. Distribusi melalui toko aplikasi sedang ditunda.
+Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.6 mempertegas tema biru dan merapikan posisi ikon serta teks. Build ini menunggu uji pemilik di ponsel. Distribusi melalui toko aplikasi sedang ditunda.
 
 Source repository ini belum memiliki file lisensi penggunaan ulang. Komponen pihak ketiga mengikuti lisensi yang dicantumkan di `dist/NOTICE.txt` dan `dist/licenses/`.
