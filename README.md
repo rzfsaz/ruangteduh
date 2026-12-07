@@ -21,7 +21,7 @@
 - **Jadwal salat Indonesia** dari tabel Kemenag RI melalui data terbuka Sajadah. Pilih daerah sendiri atau gunakan lokasi saat aplikasi dibuka.
 - **Offline di Bali dan Jawa.** Jadwal 2026–2027 untuk 124 wilayah di Bali dan Jawa tersimpan di aplikasi. Daerah lain dapat memuat jadwal saat internet tersedia.
 - **Pengingat salat** lima menit sebelumnya dan adzan dari rekaman offline.
-- **Kompas kiblat yang lebih mudah diikuti.** Emoji 🕋 berada di ujung penanda arah dan bergerak mengikuti sensor ponsel.
+- **Kompas kiblat yang lebih mudah diikuti.** Emoji 🕋 menunjuk relatif ke atas ponsel saat sensor cukup akurat; sudut dari utara sejati tetap tersedia saat sensor belum siap.
 - **Tiga tema**: terang, gelap, dan biru; pilihan tersimpan di perangkat.
 - **Hadis hari ini** yang berganti tiap hari, tersedia offline, dan disertai tautan rujukan.
 - **Dzikir dan checklist salat** tanpa akun, iklan, atau langganan.
@@ -29,7 +29,7 @@
 
 ## Coba versi Android
 
-**[Unduh Teduh 1.0.6 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
+**[Unduh Teduh 1.0.7 dari GitHub Releases](https://github.com/rzfsaz/ruangteduh/releases/latest)**
 
 Di halaman release tersedia APK untuk dipasang langsung dan file checksum. Distribusi saat ini lewat GitHub; publikasi toko aplikasi sedang tidak direncanakan.
 
@@ -70,11 +70,11 @@ Teduh tidak memerlukan akun atau analitik. Preferensi, checklist salat, hitungan
 
 - [Draf kebijakan privasi](legal/privacy-policy-draft.md), masih perlu email pengelola dan peninjauan sebelum dipakai sebagai kebijakan publik.
 - [Sumber dan lisensi komponen](dist/NOTICE.txt)
-- [Catatan QA 1.0.6](docs/QA-1.0.6.md)
-- [Catatan rilis 1.0.6](releases/1.0.6.md)
+- [Catatan QA 1.0.7](docs/QA-1.0.7.md)
+- [Catatan rilis 1.0.7](releases/1.0.7.md)
 
 ## Status
 
-Pemilik sudah mencoba versi 1.0.3 di ponsel Android dan melaporkan hasilnya berjalan baik. Versi 1.0.6 mempertegas tema biru dan merapikan posisi ikon serta teks. Build ini menunggu uji pemilik di ponsel. Distribusi melalui toko aplikasi sedang ditunda.
+Pemilik sudah mencoba versi sebelumnya di ponsel Android dan melaporkan fungsi umum berjalan baik, tetapi arah kiblat pada APK masih melenceng. Versi 1.0.7 memperbaiki penunjuk kiblat dan menunggu uji ulang sensor pada ponsel pemilik. Distribusi melalui toko aplikasi sedang ditunda.
 
 Source repository ini belum memiliki file lisensi penggunaan ulang. Komponen pihak ketiga mengikuti lisensi yang dicantumkan di `dist/NOTICE.txt` dan `dist/licenses/`.

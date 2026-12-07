@@ -1,5 +1,13 @@
 # Catatan perubahan
 
+## 1.0.7 | Kiblat lebih jelas
+
+- Penunjuk Ka’bah kini hanya muncul ketika sensor kompas cukup akurat dan ponsel diletakkan datar.
+- Penanda utara yang sebelumnya tetap diam di layar diganti dengan penanda atas ponsel. Angka sudut tanpa sensor diberi label dari utara sejati.
+- Animasi jarum memilih putaran terpendek saat melintasi 0° dan tidak berputar penuh setelah layar digambar ulang.
+
+Lihat [catatan rilis](releases/1.0.7.md) dan [pemeriksaan](docs/QA-1.0.7.md).
+
 ## 1.0.6 | Biru lebih terasa
 
 - Mempertegas tema biru dengan latar biru langit, tombol kobalt, dan ilustrasi beranda bernuansa biru.

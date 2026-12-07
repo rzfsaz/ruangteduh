@@ -54,6 +54,12 @@ select,input[type=number],.search{border-color:var(--control-border)}
 :root[data-theme="blue"] .hero-art [fill="#88ae59"]{fill:#3c79d8}
 :root[data-theme="blue"] .hero-art [fill="#f5f8cc"]{fill:#f2f8ff}
 .compass-needle{transition:transform .11s linear;will-change:transform}
+.compass-needle{opacity:0;visibility:hidden;transition:transform .18s ease-out,opacity .18s ease-out}
+.compass-needle.ready{opacity:1;visibility:visible}
+.compass-center{opacity:0}
+.compass-needle.ready+.compass-center{opacity:1}
+.phone-top{position:absolute;z-index:2;top:-23px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:750;letter-spacing:.08em;color:var(--ink);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.compass-needle{transition:none}}
 .qibla-location-note{margin-top:8px;font-size:11px;line-height:1.55;color:var(--muted)}
 .daily .quote-source{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
 .daily .quote-source small{font-size:9px;color:var(--muted)}

@@ -79,9 +79,11 @@ public class TeduhCompassPlugin extends Plugin implements SensorEventListener {
         float[] values = new float[3];
         SensorManager.getOrientation(adjusted, values);
         float heading = CompassMath.normalize((float) Math.toDegrees(values[0]) + declination);
+        boolean tilted = Math.abs(Math.toDegrees(values[1])) > 45d || Math.abs(Math.toDegrees(values[2])) > 45d;
         JSObject data = new JSObject();
         data.put("heading", heading);
         data.put("accuracy", event.accuracy);
+        data.put("tilted", tilted);
         notifyListeners("headingChange", data);
     }
 
