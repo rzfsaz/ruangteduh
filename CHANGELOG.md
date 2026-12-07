@@ -1,5 +1,13 @@
 # Catatan perubahan
 
+## 1.0.8 | Perataan antarmuka
+
+- Memusatkan ikon Subuh, Zuhur, Asar, Maghrib, dan Isya pada kartu waktu salat.
+- Membentuk tombol tutup dialog dari dua garis yang berpotongan tepat di tengah area sentuh 44 × 44 piksel.
+- Merapikan halaman proyek agar pembaca langsung menemukan fitur, cara memasang, dan APK terbaru.
+
+Lihat [catatan rilis](releases/1.0.8.md) dan [hasil pemeriksaan](docs/QA-1.0.8.md).
+
 ## 1.0.7 | Kiblat lebih jelas
 
 - Penunjuk Ka’bah kini hanya muncul ketika sensor kompas cukup akurat dan ponsel diletakkan datar.

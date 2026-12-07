@@ -88,6 +88,11 @@ button svg,.bottom-nav [data-icon]{display:block;flex-shrink:0}
 .modal-title h2{min-width:0;font-size:22px;line-height:1.25}
 .modal-title .icon-button{width:44px;height:44px;padding:0}
 .modal-title .icon-button svg{width:20px;height:20px}
+.modal-title .icon-button[data-action="close-modal"]{position:relative}
+.modal-title .icon-button[data-action="close-modal"] svg{display:none}
+.modal-title .icon-button[data-action="close-modal"]::before,.modal-title .icon-button[data-action="close-modal"]::after{content:"";position:absolute;top:50%;left:50%;width:18px;height:1.6px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
+.modal-title .icon-button[data-action="close-modal"]::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.prayer-cell>svg{display:block;margin-inline:auto}
 .primary,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;line-height:1.35;text-align:center}
 .text-button{min-height:44px;line-height:1.25}
 .location-pill{min-height:44px;min-width:0;line-height:1.2}
